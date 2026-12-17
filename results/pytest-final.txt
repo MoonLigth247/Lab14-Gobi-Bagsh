@@ -1,0 +1,43 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /home/debain13/Lab14-Gobi-Bagsh/lab14-ai-qa/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/debain13/Lab14-Gobi-Bagsh/lab14-ai-qa
+configfile: pyproject.toml
+testpaths: tests_ai, test_check_staff.py
+collecting ... collected 33 items
+
+tests_ai/test_validators.py::test_valid_email_standard PASSED            [  3%]
+tests_ai/test_validators.py::test_valid_email_short_domain PASSED        [  6%]
+tests_ai/test_validators.py::test_valid_email_subdomain PASSED           [  9%]
+tests_ai/test_validators.py::test_invalid_email_no_at PASSED             [ 12%]
+tests_ai/test_validators.py::test_invalid_email_empty PASSED             [ 15%]
+tests_ai/test_validators.py::test_invalid_email_multiple_at PASSED       [ 18%]
+tests_ai/test_validators.py::test_invalid_email_no_dot_in_domain PASSED  [ 21%]
+tests_ai/test_validators.py::test_invalid_email_dot_only_before_at PASSED [ 24%]
+tests_ai/test_validators.py::test_invalid_email_empty_local_part PASSED  [ 27%]
+tests_ai/test_validators.py::test_invalid_email_test_domain_lowercase PASSED [ 30%]
+tests_ai/test_validators.py::test_invalid_email_test_domain_uppercase PASSED [ 33%]
+tests_ai/test_validators.py::test_password_weak_short PASSED             [ 36%]
+tests_ai/test_validators.py::test_password_weak_boundary_7 PASSED        [ 39%]
+tests_ai/test_validators.py::test_password_medium_letters_only PASSED    [ 42%]
+tests_ai/test_validators.py::test_password_medium_digits_only PASSED     [ 45%]
+tests_ai/test_validators.py::test_password_strong_boundary_8 PASSED      [ 48%]
+tests_ai/test_validators.py::test_password_strong_with_special_chars PASSED [ 51%]
+test_check_staff.py::test_u1_exact_duplicate_is_found PASSED             [ 54%]
+test_check_staff.py::test_u1_clean_rows_have_no_duplicates PASSED        [ 57%]
+test_check_staff.py::test_u2_staff_id_conflict_is_found PASSED           [ 60%]
+test_check_staff.py::test_u2_same_person_not_flagged_as_u2 PASSED        [ 63%]
+test_check_staff.py::test_completeness_finds_missing_required_and_placeholder PASSED [ 66%]
+test_check_staff.py::test_completeness_allows_empty_optional_fields PASSED [ 69%]
+test_check_staff.py::test_validity_finds_bad_email_future_hire_date_and_bad_room PASSED [ 72%]
+test_check_staff.py::test_validity_accepts_boundary_hire_date_and_valid_room PASSED [ 75%]
+test_check_staff.py::test_validity_skips_placeholder_values PASSED       [ 78%]
+test_check_staff.py::test_consistency_finds_latin_char_extra_space_and_bad_education PASSED [ 81%]
+test_check_staff.py::test_consistency_accepts_hyphenated_cyrillic_name PASSED [ 84%]
+test_check_staff.py::test_accuracy_finds_unknown_unit_id_and_mismatched_name PASSED [ 87%]
+test_check_staff.py::test_accuracy_accepts_matching_unit PASSED          [ 90%]
+test_check_staff.py::test_timeliness_finds_stale_updated_at PASSED       [ 93%]
+test_check_staff.py::test_timeliness_accepts_boundary_2024_09_01 PASSED  [ 96%]
+test_check_staff.py::test_k_anonymity_returns_unique_qi_rows PASSED      [100%]
+
+============================== 33 passed in 0.04s ==============================

@@ -1,0 +1,11 @@
+name,email,age,country,role
+Anar Bat,anar.bat@example.com,25,Mongolia,QA Engineer
+Bolor Erdene,bolor_invalid_email,30,Mongolia,Developer
+Chinguun Tseren,chinguun@example.com,200,Mongolia,Analyst
+Davaa Dorj,davaa@example.com,28,Mongolia,Designer
+Enkhjin Ganzorig,,22,Mongolia,Intern
+Gantulga Suren,gantulga@example.com,-5,Mongolia,Manager
+Khulan Munkh,khulan@example.com,abc,Mongolia,Product Owner
+Munkhzul Purev,davaa@example.com,31,Mongolia,Tester
+Naranbaatar Bayar,naran@example.com,27,,Support
+Oyunbileg Tumur,oyun@example.com,35,Mongolia,DevOps
